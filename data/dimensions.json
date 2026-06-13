@@ -1,0 +1,15 @@
+{
+  "boots": {
+    "volkswagen_golf": { "length": 78.0,  "width": 100.0, "height": 48.0 },
+    "skoda_superb":    { "length": 105.0, "width": 110.0, "height": 56.0 },
+    "dacia_duster":    { "length": 97.0,  "width": 99.0,  "height": 83.6 },
+    "lada_niva":       { "length": 54.1,  "width": 104.1, "height": 87.7 }
+  },
+  "luggage": {
+    "large_suitcase":  { "length": 75, "width": 48, "height": 30 },
+    "medium_suitcase": { "length": 65, "width": 42, "height": 25 },
+    "small_suitcase":  { "length": 55, "width": 35, "height": 20 },
+    "duffel_bag":      { "length": 60, "width": 30, "height": 25 },
+    "backpack":        { "length": 45, "width": 25, "height": 20 }
+  }
+}
